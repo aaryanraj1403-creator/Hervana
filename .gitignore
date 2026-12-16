@@ -38,3 +38,7 @@ Thumbs.db
 
 # Local archives / temporary bundles
 *.zip
+
+# Netlify local state
+.netlify
+
