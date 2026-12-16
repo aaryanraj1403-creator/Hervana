@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Ensure Netlify uses root base path (Vite defaults to / when GITHUB_PAGES is not set)
+
+# HashRouter is used, but keep SPA-style fallback as a safety net.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
